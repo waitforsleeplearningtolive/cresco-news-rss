@@ -1,0 +1,47 @@
+name: Update CRESCO News RSS
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    # 毎日、日本時間の午前7時15分ごろ
+    - cron: "15 22 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-rss:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate RSS
+        run: python scripts/create_feed.py
+
+      - name: Commit RSS
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          mkdir -p docs
+          touch docs/.nojekyll
+          git add docs/cresco-news.xml docs/.nojekyll
+
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update CRESCO news RSS"
+            git push
+          fi
