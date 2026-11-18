@@ -5,7 +5,16 @@
     <link>https://www.cresco.co.jp/ja/news.html</link>
     <description>This is an unofficial RSS feed generated from publicly available news on the CRESCO LTD. website. It is not affiliated with or endorsed by CRESCO LTD.</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 12 Nov 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 17 Nov 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>当社社員が香港の技術カンファレンス「AWS Community Day Hong Kong 2026」に登壇 ― 生成AIエージェントの情報アクセス制御（RAGガバナンス）について英語で発表 ―</title>
+      <link>https://www.cresco.co.jp/ja/news/news-3786056866003127136.html</link>
+      <guid isPermaLink="true">https://www.cresco.co.jp/ja/news/news-3786056866003127136.html</guid>
+      <category>トピック</category>
+      <description>Category: トピック
+当社社員が香港の技術カンファレンス「AWS Community Day Hong Kong 2026」に登壇 ― 生成AIエージェントの情報アクセス制御（RAGガバナンス）について英語で発表 ―</description>
+      <pubDate>Tue, 17 Nov 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>「自動運転AIチャレンジ2026」で当社チーム「CRESCendo」が入賞しました</title>
       <link>https://www.cresco.co.jp/ja/news/news-5605282462312718363.html</link>
@@ -910,15 +919,6 @@ UiPath社の「UiPath Japan Partner Award 2024」にて、「Master Dealmaker Pa
       <description>Category: トピック
 「ソフトウェア・ディファインド・ビークル・サミット2025」にて、展示スポンサーとして出展いたします</description>
       <pubDate>Tue, 27 May 2025 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>「第45回世界アマチュア囲碁選手権戦」で当社社員が準優勝いたしました</title>
-      <link>https://www.cresco.co.jp/ja/news/news7322285751694732794.html</link>
-      <guid isPermaLink="true">https://www.cresco.co.jp/ja/news/news7322285751694732794.html</guid>
-      <category>トピック</category>
-      <description>Category: トピック
-「第45回世界アマチュア囲碁選手権戦」で当社社員が準優勝いたしました</description>
-      <pubDate>Mon, 26 May 2025 15:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
