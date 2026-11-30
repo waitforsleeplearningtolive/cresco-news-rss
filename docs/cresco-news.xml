@@ -5,7 +5,16 @@
     <link>https://www.cresco.co.jp/ja/news.html</link>
     <description>This is an unofficial RSS feed generated from publicly available news on the CRESCO LTD. website. It is not affiliated with or endorsed by CRESCO LTD.</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 17 Nov 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>「第9回 U-16プログラミングコンテスト札幌大会」に協賛いたしました</title>
+      <link>https://www.cresco.co.jp/ja/news/news-6901822453515378022.html</link>
+      <guid isPermaLink="true">https://www.cresco.co.jp/ja/news/news-6901822453515378022.html</guid>
+      <category>トピック</category>
+      <description>Category: トピック
+「第9回 U-16プログラミングコンテスト札幌大会」に協賛いたしました</description>
+      <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>当社社員が香港の技術カンファレンス「AWS Community Day Hong Kong 2026」に登壇 ― 生成AIエージェントの情報アクセス制御（RAGガバナンス）について英語で発表 ―</title>
       <link>https://www.cresco.co.jp/ja/news/news-3786056866003127136.html</link>
@@ -910,15 +919,6 @@ UiPath社の「UiPath Japan Partner Award 2024」にて、「Master Dealmaker Pa
       <description>Category: トピック
 「UiPath Agentic Automation Summit in Tokyo」にスポンサーとして出展いたします</description>
       <pubDate>Thu, 29 May 2025 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>「ソフトウェア・ディファインド・ビークル・サミット2025」にて、展示スポンサーとして出展いたします</title>
-      <link>https://www.cresco.co.jp/ja/news/news-6150989844184926998.html</link>
-      <guid isPermaLink="true">https://www.cresco.co.jp/ja/news/news-6150989844184926998.html</guid>
-      <category>トピック</category>
-      <description>Category: トピック
-「ソフトウェア・ディファインド・ビークル・サミット2025」にて、展示スポンサーとして出展いたします</description>
-      <pubDate>Tue, 27 May 2025 15:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
