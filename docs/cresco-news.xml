@@ -5,7 +5,16 @@
     <link>https://www.cresco.co.jp/ja/news.html</link>
     <description>This is an unofficial RSS feed generated from publicly available news on the CRESCO LTD. website. It is not affiliated with or endorsed by CRESCO LTD.</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>日本航空株式会社様のAIエージェント活用による業務効率化事例を公開</title>
+      <link>https://www.cresco.co.jp/ja/news/news-1760873148309577379.html</link>
+      <guid isPermaLink="true">https://www.cresco.co.jp/ja/news/news-1760873148309577379.html</guid>
+      <category>トピック</category>
+      <description>Category: トピック
+日本航空株式会社様のAIエージェント活用による業務効率化事例を公開</description>
+      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>「第9回 U-16プログラミングコンテスト札幌大会」に協賛いたしました</title>
       <link>https://www.cresco.co.jp/ja/news/news-6901822453515378022.html</link>
@@ -910,15 +919,6 @@ UiPath社の「UiPath Japan Partner Award 2024」にて、「Master Dealmaker Pa
       <description>Category: トピック
 当社社員が公立はこだて未来大学 高度ICTコースの講義「要求の定義～ソフトウェアプロセスと品質～」のゲスト講師を担当いたしました</description>
       <pubDate>Sun, 01 Jun 2025 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>「UiPath Agentic Automation Summit in Tokyo」にスポンサーとして出展いたします</title>
-      <link>https://www.cresco.co.jp/ja/news/news4581840671857688568.html</link>
-      <guid isPermaLink="true">https://www.cresco.co.jp/ja/news/news4581840671857688568.html</guid>
-      <category>トピック</category>
-      <description>Category: トピック
-「UiPath Agentic Automation Summit in Tokyo」にスポンサーとして出展いたします</description>
-      <pubDate>Thu, 29 May 2025 15:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
