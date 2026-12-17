@@ -5,7 +5,16 @@
     <link>https://www.cresco.co.jp/ja/news.html</link>
     <description>This is an unofficial RSS feed generated from publicly available news on the CRESCO LTD. website. It is not affiliated with or endorsed by CRESCO LTD.</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>「第13回 U-16プログラミングコンテスト北海道大会」に協賛いたしました</title>
+      <link>https://www.cresco.co.jp/ja/news/news-6343503838834035825.html</link>
+      <guid isPermaLink="true">https://www.cresco.co.jp/ja/news/news-6343503838834035825.html</guid>
+      <category>トピック</category>
+      <description>Category: トピック
+「第13回 U-16プログラミングコンテスト北海道大会」に協賛いたしました</description>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>当社の生成AIを活用した業務変革の実践事例が「Taskhubマガジン」のインタビュー記事で紹介されました</title>
       <link>https://www.cresco.co.jp/ja/news/news8917172286861888816.html</link>
@@ -910,15 +919,6 @@ UiPath社の「UiPath Japan Partner Award 2024」にて、「Master Dealmaker Pa
       <description>Category: トピック
 付のニッキンに、当社の「AI駆動開発プラットフォーム導入支援サービス」についての記事および広告が掲載されました</description>
       <pubDate>Thu, 12 Jun 2025 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>「AWS Summit Japan 2025」に出展・講演いたします</title>
-      <link>https://www.cresco.co.jp/ja/news/news4084705523718482997.html</link>
-      <guid isPermaLink="true">https://www.cresco.co.jp/ja/news/news4084705523718482997.html</guid>
-      <category>トピック</category>
-      <description>Category: トピック
-「AWS Summit Japan 2025」に出展・講演いたします</description>
-      <pubDate>Tue, 10 Jun 2025 15:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
